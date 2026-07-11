@@ -89,23 +89,23 @@ SMOTE - Handling imbalanced data
 ## 📁 Project Structure
 churn-prediction-platform/
 ├── backend/
-│ ├── app.py # FastAPI application
-│ ├── train_model.py # Model training script
-│ ├── requirements.txt # Python dependencies
+│ ├── app.py                  # FastAPI application
+│ ├── train_model.py          # Model training script
+│ ├── requirements.txt        # Python dependencies
 │ └── models/
-│ ├── churn_model.joblib # Trained model
-│ ├── scaler.joblib # Feature scaler
-│ └── feature_columns.joblib # Feature list
+│ ├── churn_model.joblib      # Trained model
+│ ├── scaler.joblib           # Feature scaler
+│ └── feature_columns.joblib  # Feature list
 ├── frontend/
 │ ├── src/
-│ │ ├── App.js # Main React component
-│ │ ├── App.css # Styling with animations
-│ │ └── index.js # Entry point
+│ │ ├── App.js     # Main React component
+│ │ ├── App.css    # Styling with animations
+│ │ └── index.js   # Entry point
 │ ├── public/
 │ │ └── index.html
 │ └── package.json
 ├── notebooks/
-│ └── model_training.ipynb # Jupyter notebook
+│ └── model_training.ipynb  # Jupyter notebook
 ├── README.md
 └── LICENSE
 
