@@ -1,0 +1,74 @@
+{
+  "source_dataset": "dataset/engineered_telco_churn.csv",
+  "target_column": "Churn",
+  "feature_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "TenureGroup",
+    "TotalServices",
+    "IsLongTermContract",
+    "HasFamily"
+  ],
+  "excluded_columns": [
+    "customerID"
+  ],
+  "test_size": 0.2,
+  "train_size": 0.8,
+  "random_state": 42,
+  "stratified": true,
+  "shapes": {
+    "full": [
+      7043,
+      24
+    ],
+    "X_train": [
+      5634,
+      23
+    ],
+    "X_test": [
+      1409,
+      23
+    ],
+    "y_train": [
+      5634
+    ],
+    "y_test": [
+      1409
+    ]
+  },
+  "class_distribution": {
+    "original": {
+      "0": 5174,
+      "1": 1869
+    },
+    "train": {
+      "0": 4139,
+      "1": 1495
+    },
+    "test": {
+      "0": 1035,
+      "1": 374
+    }
+  },
+  "outputs": {
+    "train_csv": "dataset/train_data.csv",
+    "test_csv": "dataset/test_data.csv"
+  }
+}
