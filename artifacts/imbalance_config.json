@@ -1,0 +1,41 @@
+{
+  "train_shape": [
+    5634,
+    23
+  ],
+  "test_shape": [
+    1409,
+    23
+  ],
+  "train_class_counts": {
+    "0": 4139,
+    "1": 1495
+  },
+  "test_class_counts": {
+    "0": 1035,
+    "1": 374
+  },
+  "train_churn_rate_pct": 26.54,
+  "test_churn_rate_pct": 26.54,
+  "neg_to_pos_ratio": 2.768562,
+  "sklearn_balanced_class_weights": {
+    "0": 0.680599,
+    "1": 1.884281
+  },
+  "xgboost_starting_scale_pos_weight": 2.768562,
+  "initial_chosen_technique": "class_weighting",
+  "planned_experiments": [
+    "baseline_unweighted",
+    "class_weighted (class_weight='balanced' / scale_pos_weight~2.77)",
+    "fold_safe_oversampling (RandomOverSampler / SMOTENC inside CV folds only)"
+  ],
+  "evaluation_metrics": [
+    "Precision",
+    "Recall",
+    "F1-score",
+    "ROC-AUC",
+    "PR-AUC",
+    "Accuracy"
+  ],
+  "test_data_modified": false
+}

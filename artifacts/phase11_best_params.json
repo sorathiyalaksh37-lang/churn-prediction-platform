@@ -1,0 +1,45 @@
+{
+  "tuned_logistic_regression_balanced": {
+    "refit_metric": "f1",
+    "best_cv_refit_score": 0.6276,
+    "best_params": {
+      "solver": "lbfgs",
+      "C": 100.0
+    },
+    "model_path": "models/tuned_logistic_regression_balanced.joblib"
+  },
+  "tuned_logistic_regression_unweighted": {
+    "refit_metric": "roc_auc",
+    "best_cv_refit_score": 0.8461,
+    "best_params": {
+      "solver": "lbfgs",
+      "C": 100.0
+    },
+    "model_path": "models/tuned_logistic_regression_unweighted.joblib"
+  },
+  "tuned_xgboost": {
+    "refit_metric": "f1",
+    "best_cv_refit_score": 0.6348,
+    "best_params": {
+      "subsample": 0.8,
+      "scale_pos_weight": 2.0,
+      "n_estimators": 200,
+      "max_depth": 5,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+    },
+    "model_path": "models/tuned_xgboost.joblib"
+  },
+  "tuned_random_forest": {
+    "refit_metric": "f1",
+    "best_cv_refit_score": 0.6322,
+    "best_params": {
+      "n_estimators": 300,
+      "min_samples_split": 5,
+      "min_samples_leaf": 1,
+      "max_depth": 10,
+      "class_weight": "balanced"
+    },
+    "model_path": "models/tuned_random_forest.joblib"
+  }
+}
