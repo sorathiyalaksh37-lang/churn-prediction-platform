@@ -1,0 +1,217 @@
+{
+  "model_explained": "Tuned XGBoost",
+  "selected_threshold": 0.45,
+  "samples_explained": 5634,
+  "note": "SHAP values reflect learned model associations, not proven causation. Validate retention actions with business experiments.",
+  "top_10_features": [
+    {
+      "rank": 1,
+      "feature": "num__IsLongTermContract",
+      "mean_abs_shap": 0.7424,
+      "direction": "Higher value pushes AWAY from churn (-)",
+      "recommended_business_action": "Reinforce contract renewal benefits ahead of expiration to preserve the strong retention effect of 1-year and 2-year commitments."
+    },
+    {
+      "rank": 2,
+      "feature": "num__tenure",
+      "mean_abs_shap": 0.2432,
+      "direction": "Higher value pushes AWAY from churn (-)",
+      "recommended_business_action": "Focus proactive onboarding and 90-day/first-year check-ins on early-tenure customers where churn risk concentrates."
+    },
+    {
+      "rank": 3,
+      "feature": "cat__InternetService_Fiber optic",
+      "mean_abs_shap": 0.1819,
+      "direction": "Higher value pushes TOWARD churn (+)",
+      "recommended_business_action": "Audit fiber-optic pricing, service reliability, and onboarding expectations\u2014high-paying fiber customers show strong churn associations."
+    },
+    {
+      "rank": 4,
+      "feature": "num__MonthlyCharges",
+      "mean_abs_shap": 0.1752,
+      "direction": "Higher value pushes TOWARD churn (+)",
+      "recommended_business_action": "Review high-tier monthly bill sensitivity and offer value-aligned bundle options for high-charge segments."
+    },
+    {
+      "rank": 5,
+      "feature": "cat__OnlineSecurity_No",
+      "mean_abs_shap": 0.1706,
+      "direction": "Higher value pushes TOWARD churn (+)",
+      "recommended_business_action": "Bundle or promote OnlineSecurity trials for internet customers currently lacking security add-ons."
+    },
+    {
+      "rank": 6,
+      "feature": "cat__PaymentMethod_Electronic check",
+      "mean_abs_shap": 0.117,
+      "direction": "Higher value pushes TOWARD churn (+)",
+      "recommended_business_action": "Encourage switching from electronic check to automatic bank transfer or credit-card billing via small billing credits."
+    },
+    {
+      "rank": 7,
+      "feature": "cat__Contract_One year",
+      "mean_abs_shap": 0.0966,
+      "direction": "Higher value pushes TOWARD churn (+)",
+      "recommended_business_action": "Investigate customer segment patterns around 'cat__Contract_One year' and validate retention interventions via controlled A/B tests."
+    },
+    {
+      "rank": 8,
+      "feature": "cat__TechSupport_No",
+      "mean_abs_shap": 0.0927,
+      "direction": "Higher value pushes TOWARD churn (+)",
+      "recommended_business_action": "Increase awareness and accessibility of TechSupport packages, especially for fiber-optic and newer subscribers."
+    },
+    {
+      "rank": 9,
+      "feature": "cat__PaperlessBilling_No",
+      "mean_abs_shap": 0.0614,
+      "direction": "Higher value pushes AWAY from churn (-)",
+      "recommended_business_action": "Investigate customer segment patterns around 'cat__PaperlessBilling_No' and validate retention interventions via controlled A/B tests."
+    },
+    {
+      "rank": 10,
+      "feature": "num__TotalCharges",
+      "mean_abs_shap": 0.0611,
+      "direction": "Higher value pushes AWAY from churn (-)",
+      "recommended_business_action": "Use billing-history milestones to trigger loyalty rewards before cumulative friction builds."
+    }
+  ],
+  "engineered_features_summary": [
+    {
+      "rank": 1,
+      "feature": "num__IsLongTermContract",
+      "mean_abs_shap": 0.7424
+    },
+    {
+      "rank": 21,
+      "feature": "num__TotalServices",
+      "mean_abs_shap": 0.0092
+    },
+    {
+      "rank": 23,
+      "feature": "num__HasFamily",
+      "mean_abs_shap": 0.0043
+    },
+    {
+      "rank": 33,
+      "feature": "cat__TenureGroup_Established",
+      "mean_abs_shap": 0.0009
+    },
+    {
+      "rank": 35,
+      "feature": "cat__TenureGroup_Early",
+      "mean_abs_shap": 0.0006
+    },
+    {
+      "rank": 39,
+      "feature": "cat__TenureGroup_Loyal",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 52,
+      "feature": "cat__TenureGroup_New",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "individual_customer_explanations": {
+    "customer_1_high_risk": {
+      "row_index": 26,
+      "predicted_probability": 0.7671,
+      "predicted_class": 1,
+      "actual_churn": 1,
+      "top_pushing_toward_churn": [
+        {
+          "feature": "num__IsLongTermContract",
+          "shap_value": 0.7108
+        },
+        {
+          "feature": "num__tenure",
+          "shap_value": 0.2733
+        },
+        {
+          "feature": "cat__InternetService_Fiber optic",
+          "shap_value": 0.189
+        },
+        {
+          "feature": "cat__OnlineSecurity_No",
+          "shap_value": 0.1562
+        },
+        {
+          "feature": "cat__PaymentMethod_Electronic check",
+          "shap_value": 0.1124
+        }
+      ],
+      "top_pushing_away_from_churn": [
+        {
+          "feature": "cat__MultipleLines_No",
+          "shap_value": -0.07
+        },
+        {
+          "feature": "cat__Contract_One year",
+          "shap_value": -0.0506
+        },
+        {
+          "feature": "cat__StreamingTV_No",
+          "shap_value": -0.0093
+        },
+        {
+          "feature": "cat__PhoneService_No",
+          "shap_value": -0.0093
+        },
+        {
+          "feature": "cat__MultipleLines_Yes",
+          "shap_value": -0.0079
+        }
+      ]
+    },
+    "customer_2_low_risk": {
+      "row_index": 2,
+      "predicted_probability": 0.0797,
+      "predicted_class": 0,
+      "actual_churn": 0,
+      "top_pushing_toward_churn": [
+        {
+          "feature": "cat__PhoneService_No",
+          "shap_value": 0.0299
+        },
+        {
+          "feature": "num__tenure",
+          "shap_value": 0.0122
+        },
+        {
+          "feature": "cat__MultipleLines_No",
+          "shap_value": 0.0105
+        },
+        {
+          "feature": "cat__OnlineBackup_Yes",
+          "shap_value": 0.0099
+        },
+        {
+          "feature": "cat__DeviceProtection_No",
+          "shap_value": 0.0034
+        }
+      ],
+      "top_pushing_away_from_churn": [
+        {
+          "feature": "num__IsLongTermContract",
+          "shap_value": -1.1113
+        },
+        {
+          "feature": "num__MonthlyCharges",
+          "shap_value": -0.2096
+        },
+        {
+          "feature": "cat__OnlineSecurity_No",
+          "shap_value": -0.1708
+        },
+        {
+          "feature": "cat__Contract_One year",
+          "shap_value": -0.1495
+        },
+        {
+          "feature": "cat__InternetService_Fiber optic",
+          "shap_value": -0.1194
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "selected_model_name": "Tuned XGBoost",
+  "selected_model_slug": "tuned_xgboost",
+  "selected_threshold": 0.45,
+  "train_samples": 5634,
+  "test_samples": 1409,
+  "oof_training_metrics_at_threshold": {
+    "Accuracy": 0.7666,
+    "Precision": 0.5427,
+    "Recall": 0.7652,
+    "F1-score": 0.635,
+    "ROC-AUC": 0.8478,
+    "PR-AUC": 0.6638
+  },
+  "test_metrics": {
+    "Accuracy": 0.7608,
+    "Precision": 0.5339,
+    "Recall": 0.7781,
+    "F1-score": 0.6333,
+    "ROC-AUC": 0.8467,
+    "PR-AUC": 0.6573
+  },
+  "test_confusion_matrix": {
+    "TN": 781,
+    "FP": 254,
+    "FN": 83,
+    "TP": 291
+  },
+  "model_path": "models/final_churn_model.joblib"
+}

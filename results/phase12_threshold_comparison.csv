@@ -1,0 +1,37 @@
+Model,Slug,Role,Threshold,Accuracy,Precision,Recall,F1-score,OOF_ROC_AUC,OOF_PR_AUC,TP,FP,TN,FN
+Tuned XGBoost,tuned_xgboost,primary,0.2,0.5861,0.3866,0.9545,0.5503,0.8478,0.6638,1427,2264,1875,68
+Tuned XGBoost,tuned_xgboost,primary,0.25,0.6397,0.4188,0.9231,0.5762,0.8478,0.6638,1380,1915,2224,115
+Tuned XGBoost,tuned_xgboost,primary,0.3,0.6834,0.451,0.889,0.5984,0.8478,0.6638,1329,1618,2521,166
+Tuned XGBoost,tuned_xgboost,primary,0.35,0.7199,0.4843,0.8562,0.6187,0.8478,0.6638,1280,1363,2776,215
+Tuned XGBoost,tuned_xgboost,primary,0.4,0.7439,0.511,0.806,0.6255,0.8478,0.6638,1205,1153,2986,290
+Tuned XGBoost,tuned_xgboost,primary,0.45,0.7666,0.5427,0.7652,0.635,0.8478,0.6638,1144,964,3175,351
+Tuned XGBoost,tuned_xgboost,primary,0.5,0.7843,0.5763,0.707,0.635,0.8478,0.6638,1057,777,3362,438
+Tuned XGBoost,tuned_xgboost,primary,0.55,0.7996,0.619,0.6368,0.6278,0.8478,0.6638,952,586,3553,543
+Tuned XGBoost,tuned_xgboost,primary,0.6,0.8039,0.6502,0.5645,0.6044,0.8478,0.6638,844,454,3685,651
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.2,0.5896,0.3885,0.9518,0.5518,0.8456,0.6612,1423,2240,1899,72
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.25,0.6246,0.4095,0.9385,0.5702,0.8456,0.6612,1403,2023,2116,92
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.3,0.6487,0.4254,0.9224,0.5822,0.8456,0.6612,1379,1863,2276,116
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.35,0.6734,0.4431,0.8983,0.5935,0.8456,0.6612,1343,1688,2451,152
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.4,0.7031,0.4679,0.8669,0.6077,0.8456,0.6612,1296,1474,2665,199
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.45,0.7267,0.4911,0.8341,0.6182,0.8456,0.6612,1247,1292,2847,248
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.5,0.7488,0.5173,0.798,0.6277,0.8456,0.6612,1193,1113,3026,302
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.55,0.7625,0.5375,0.7532,0.6273,0.8456,0.6612,1126,969,3170,369
+Tuned Logistic Regression (Balanced),tuned_logistic_regression_balanced,primary,0.6,0.7792,0.5668,0.7124,0.6313,0.8456,0.6612,1065,814,3325,430
+Tuned Random Forest,tuned_random_forest,primary,0.2,0.6282,0.4108,0.9244,0.5688,0.8443,0.6546,1382,1982,2157,113
+Tuned Random Forest,tuned_random_forest,primary,0.25,0.67,0.4404,0.899,0.5912,0.8443,0.6546,1344,1708,2431,151
+Tuned Random Forest,tuned_random_forest,primary,0.3,0.7061,0.4709,0.8722,0.6116,0.8443,0.6546,1304,1465,2674,191
+Tuned Random Forest,tuned_random_forest,primary,0.35,0.7302,0.4951,0.8401,0.623,0.8443,0.6546,1256,1281,2858,239
+Tuned Random Forest,tuned_random_forest,primary,0.4,0.7485,0.5168,0.804,0.6292,0.8443,0.6546,1202,1124,3015,293
+Tuned Random Forest,tuned_random_forest,primary,0.45,0.7638,0.5391,0.7559,0.6294,0.8443,0.6546,1130,966,3173,365
+Tuned Random Forest,tuned_random_forest,primary,0.5,0.7787,0.5653,0.7177,0.6325,0.8443,0.6546,1073,825,3314,422
+Tuned Random Forest,tuned_random_forest,primary,0.55,0.79,0.5926,0.6676,0.6279,0.8443,0.6546,998,686,3453,497
+Tuned Random Forest,tuned_random_forest,primary,0.6,0.7991,0.6219,0.6194,0.6206,0.8443,0.6546,926,563,3576,569
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.2,0.7089,0.4733,0.8602,0.6106,0.8458,0.6625,1286,1431,2708,209
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.25,0.7419,0.5086,0.812,0.6255,0.8458,0.6625,1214,1173,2966,281
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.3,0.7625,0.5373,0.7565,0.6283,0.8458,0.6625,1131,974,3165,364
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.35,0.7801,0.5682,0.713,0.6325,0.8458,0.6625,1066,810,3329,429
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.4,0.7941,0.603,0.6562,0.6284,0.8458,0.6625,981,646,3493,514
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.45,0.8,0.6305,0.5946,0.612,0.8458,0.6625,889,521,3618,606
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.5,0.8067,0.6697,0.5358,0.5953,0.8458,0.6625,801,395,3744,694
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.55,0.804,0.693,0.4696,0.5598,0.8458,0.6625,702,311,3828,793
+Tuned Logistic Regression (Unweighted),tuned_logistic_regression_unweighted,benchmark,0.6,0.7985,0.7179,0.3967,0.511,0.8458,0.6625,593,233,3906,902
